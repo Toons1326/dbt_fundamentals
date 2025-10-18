@@ -1,0 +1,13 @@
+default:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      threads: 16
+      account: xwufaif-un57388
+      user: TOONS
+      database: raw
+      warehouse: transforming
+      schema: stripe
+      password: Toons_DBT,2025!
+      role: accountadmin
